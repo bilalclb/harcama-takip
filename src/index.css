@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Proje renk paleti ve yazı tipi: bg-kemik, text-bordo, font-baslik gibi kullanılır */
+@theme {
+  --color-kemik: #F4EFE4;
+  --color-kemik-koyu: #E7DECB;
+  --color-kart: #FBF9F4;
+  --color-bordo: #9B2D3F;
+  --color-bordo-koyu: #7C2231;
+  --color-yazi: #3A2E2C;
+  --font-baslik: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  /* Genel yazı rengi */
+  body {
+    color: var(--color-yazi);
+  }
+
+  /* Çizgi renklerini kemik tonuna çek */
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-kemik-koyu);
+  }
+}
