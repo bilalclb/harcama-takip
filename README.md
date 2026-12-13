@@ -53,15 +53,16 @@ src/
 
 ## Yapay Zekayı Nasıl Kullandım
 
-Geliştirme boyunca yapay zeka asistanı olarak **Claude**'u kullandım.
+Geliştirme boyunca yapay zeka asistanı olarak **Claude**'u kullandım. Projenin yönünü, kapsamını ve kararlarını ben belirledim, kod taslaklarının büyük kısmını Claude üretti.
 
-- **Fikir ve plan:** Belgedeki örnek fikirler arasından harcama takibini seçtim. Ekranları, bileşenleri ve veri modelini (`id, açıklama, tutar, kategori, tarih`) Claude ile birlikte planladım.
-- **Kurulum:** Vite ile React projesinin oluşturulmasını ve Tailwind CSS kurulumunu Claude'un adım adım rehberliğiyle yaptım. Kurulum adımları Tailwind'in güncel resmi dokümanıyla karşılaştırılarak verildi.
-- **Hata ayıklama:** Paketleri yanlış klasöre kurduğumu fark edip Claude ile temizleyip doğru klasöre yeniden kurdum.
-- **Kod üretimi:** Bileşenlerin taslağını Claude yazdı. Ben çalıştırıp test ettim (ekleme, doğrulama, sayfa yenilenince verinin kalması, silme, filtre, limit) ve kodun ne yaptığını anlamaya çalıştım.
-- **Tasarım:** Kemik beyazı ve bordo renk paletini ve görsel detayları Claude ile birlikte belirledim. Renkler tek bir dosyada (`index.css`) tanımlı.
-- **Geliştirme:** İlk sürümden sonra kategori filtresi, kategori dökümü ve aylık limit özelliklerini Claude ile ekledim.
-- **Dokümantasyon:** README taslağını Claude ile hazırladım.
+- **Fikir ve plan:** Belgedeki örnek fikirler arasından harcama takibini seçtim. Ekranları, bileşenleri ve veri modelini (`id, açıklama, tutar, kategori, tarih`) Claude ile birlikte planlayıp planı ben onayladım.
+- **Kurulum:** Vite ile React projesini ve Tailwind CSS'i kurdum. Kurulum adımları Claude'un rehberliğinde ve Tailwind'in güncel resmi dokümanına göre ilerledi.
+- **Hata ayıklama:** Paketleri yanlış klasöre kurduğumu fark edip yanlış kurulan dosyaları temizledim, paketleri doğru klasöre yeniden kurdum. Git adresini eklerken de komutları tek tek kontrol edip projenin doğru depoya gittiğini doğruladım.
+- **Kod üretimi ve inceleme:** Bileşenlerin taslağını Claude yazdı. Kodu satır satır inceledim ve her dosyanın ne yaptığını, verilerin bileşenler arasında nasıl aktığını ve LocalStorage ile nasıl saklandığını tam olarak anladım. Çalıştırıp ekleme, doğrulama, silme, filtre, limit ve sayfa yenilendikten sonra verinin kalması gibi senaryoları kendim test ettim.
+- **Tasarım:** Kemik beyazı ve bordo renk paletini ben seçtim, bordonun aşırı koyu olmamasını istedim. Renkler tek bir dosyada (`index.css`) tanımlı olduğu için tek yerden değiştirilebiliyor.
+- **Geliştirme:** İlk sürümden sonra kategori filtresi, kategori dökümü ve aylık bütçe limiti özelliklerini ekletmeye ben karar verdim.
+- **Yayınlama:** Projeyi GitHub'a ben yükledim ve Netlify ile ben yayınladım.
+- **Dokümantasyon:** README taslağını Claude ile hazırladım, içeriği kendi çalışmama göre düzenledim.
 
 [Burayı kendi deneyiminle genişlet: hangi istemleri yazdın, Claude'un önerdiği bir şeyi nerede değiştirdin ya da hangi hatayla karşılaştın?]
 
