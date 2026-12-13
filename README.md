@@ -4,7 +4,7 @@ Günlük harcamalarını kategorilere göre kaydedip toplamını, kategori dök�
 
 ![Uygulama ekran görüntüsü](screenshots/harcamatakip.png)
 
-**Canlı link:** [Netlify/Vercel linki]
+**Canlı link:** https://bilalclb-harcama-takip.netlify.app
 
 ## Özellikler
 
